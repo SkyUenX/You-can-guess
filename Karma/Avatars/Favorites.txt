@@ -1,0 +1,72 @@
+[
+  {
+    "ThumbnailImageUrl": "https://d348imysud55la.cloudfront.net/Avatar-Robot-Image-2017415f1_3_a.file_0e8c4e32-7444-44ea-ade4-313c010d4bae.1.png",
+    "Id": "avtr_c38a1615-5bf5-42b4-84eb-a8b6c37cbd11",
+    "Name": "Robot"
+  },
+  {
+    "ThumbnailImageUrl": "https://api.vrchat.cloud/api/1/image/file_e8c3bb2d-303e-48f2-8cfa-d338589d2fa4/1/256",
+    "Id": "avtr_b0bdc535-c91a-44c2-b009-b000a43003fb",
+    "Name": "Kyu"
+  },
+  {
+    "ThumbnailImageUrl": "https://api.vrchat.cloud/api/1/image/file_d0ca6a65-9f4e-4313-a44b-33fe3e979f72/1/256",
+    "Id": "avtr_b5e1b2ea-949d-4ab1-b82a-7352b4ecffce",
+    "Name": "ċаt's femboy ＃1"
+  },
+  {
+    "ThumbnailImageUrl": "https://api.vrchat.cloud/api/1/image/file_4402b1d3-b3c8-4552-ac26-2400289ae3e2/3/256",
+    "Id": "avtr_48405e63-219e-402d-881c-4f99584018fd",
+    "Name": "pink glorbus"
+  },
+  {
+    "ThumbnailImageUrl": "https://api.vrchat.cloud/api/1/image/file_d82e4421-9271-41b7-b2b4-b06660fd07e7/3/256",
+    "Id": "avtr_64e174f8-cbb7-4f5b-8ef1-d63268679918",
+    "Name": "Virtual Red bull"
+  },
+  {
+    "ThumbnailImageUrl": "https://api.vrchat.cloud/api/1/image/file_9d32f135-e0b1-45bc-a264-806621dbb984/2/256",
+    "Id": "avtr_b3aa415c-7397-4007-9c6f-ed42b1e8d4b5",
+    "Name": "Axo's Trex Cynessa"
+  },
+  {
+    "ThumbnailImageUrl": "https://api.vrchat.cloud/api/1/image/file_d8fcf5c2-ed52-4cde-8465-16c0fa7e15f0/1/256",
+    "Id": "avtr_97f2c008-4b95-4b3d-be04-dbc231365b60",
+    "Name": "Calcium"
+  },
+  {
+    "ThumbnailImageUrl": "https://api.vrchat.cloud/api/1/image/file_fc556d7e-96cf-4b5f-9a2f-dd12ad81886b/3/256",
+    "Id": "avtr_4118d251-5c19-4e18-9590-fb5b035d7d27",
+    "Name": "Axo's Cyn"
+  },
+  {
+    "ThumbnailImageUrl": "https://api.vrchat.cloud/api/1/image/file_07117ab5-605a-4390-9bb9-4c6ad301bea9/1/256",
+    "Id": "avtr_5bd8247e-0660-4a6a-9b3e-c887ad91e78c",
+    "Name": "Lolz ೨୧"
+  },
+  {
+    "ThumbnailImageUrl": "https://api.vrchat.cloud/api/1/image/file_b6b5a53f-ffdf-4567-8050-ce363af59178/1/256",
+    "Id": "avtr_fa227af4-a1d8-4c15-b1c4-c039e660eb16",
+    "Name": "Negxtive"
+  },
+  {
+    "ThumbnailImageUrl": "https://api.vrchat.cloud/api/1/image/file_488b98cb-846f-4bd6-b4dc-2e5b36738f66/2/256",
+    "Id": "avtr_07b5474c-31b2-4bed-a0d1-1b3546bbddc2",
+    "Name": "Leen ა"
+  },
+  {
+    "ThumbnailImageUrl": "https://api.vrchat.cloud/api/1/image/file_d8f43150-e8b6-4a9c-94ea-ac8a87d4b2de/1/256",
+    "Id": "avtr_8449aecf-0419-44e2-8063-09499d377e30",
+    "Name": "CS2 FBi Rework"
+  },
+  {
+    "ThumbnailImageUrl": "https://api.vrchat.cloud/api/1/image/file_8b08a4d3-19e7-407d-95eb-cc203e3b438d/2/256",
+    "Id": "avtr_2f97daef-b379-4c96-b158-d49eb3968865",
+    "Name": "Anik‚ Halloween 2023"
+  },
+  {
+    "ThumbnailImageUrl": "https://api.vrchat.cloud/api/1/image/file_cea400b5-552f-4f56-8fff-29a1c1b358ab/1/256",
+    "Id": "avtr_7968bbab-1654-497b-ab46-b4d8f5f51976",
+    "Name": "Cake"
+  }
+]

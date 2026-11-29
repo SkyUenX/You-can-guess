@@ -1,0 +1,286 @@
+.BackgroundLayer1
+{
+	image-color: $BG$;
+}
+
+.BackgroundLayer2
+{
+	image-color: $ACCT$;
+}
+
+.BackgroundButton
+{
+	image-color: $BASE$;	
+}
+
+.BackgroundButton:hover
+{
+	image-color: $HIGH$;
+}
+
+.BackgroundButton:disabled
+{
+	image-color: $DARK$
+}
+
+.BackgroundMissingInfo
+{
+	image-color: $BG$;
+}
+
+
+.Emoji-CategoryHeader
+{
+	image-color: $BASE$;
+}
+
+.Emoji-CategoryHeader:hover
+{
+
+	image-color: $BASE$;
+}
+
+.NotificationTabIndicator
+{
+	image-color: $BG$;
+}
+
+.NotificationTabIndicator:hover
+{
+	image-color: $BASE$;
+}
+
+.NotificationTabIndicator:selected
+{
+	image-color: $HIGH$;
+}
+.BackgroundWing
+{
+	image-color: $BG$;
+}
+
+.WingListItemBackground
+{
+	image-color: $BG$;
+}
+.WingListItemBackground:hover
+{
+	image-color: $BASE$;
+}
+.ButtonWing
+{
+	image-color: $BASE$;
+}
+.ButtonWing:hover:enabled
+{
+	image-color: $HIGH$;
+}
+.ButtonWing:hover:disabled
+{
+	image-color: $BG$;
+}
+.ButtonWing:active:enabled
+{
+	image-color: $HIGH$;
+}
+.ButtonWing:disabled
+{
+	image-color: $BG$;
+}
+.WingDropdownItemBackground
+{
+	image-color: $BASE$;
+}
+
+.WingDropdown
+{
+	image-color: $BASE$;
+}
+
+.WingDropdown:hover
+{
+	image-color: $HIGH$;
+}
+
+.NotificationCell
+{
+	image-color: $BASE$;
+}
+
+.NotificationCell:hover
+{
+	image-color: $HIGH$;
+}
+.ButtonSquareQM
+{
+	image-color: $BASE$;
+}
+.ButtonSquareQM:hover:enabled
+{
+	image-color: $HIGH$;
+}
+.ButtonSquareQM:hover:disabled
+{
+	image-color: $BASE$;
+}
+.ButtonSquareQM:active:enabled
+{
+	image-color: $BASE$;
+}
+.ButtonSquareQM:disabled
+{
+	image-color: $BG$;
+}
+.ButtonStatic
+{
+	image-color: $BASE$;
+}
+.TabBottom
+{
+	image-color: $BG$;
+}
+.TabBottom:selected
+{
+	image-color: $HIGH$;
+}
+.MicToggle
+{
+	image-color: $BASE$;
+}
+.SafeModeToggle
+{
+	image-color: $BASE$;
+}
+
+.WingTabLeft:hover
+{
+	image-color: $DARK$;
+}
+
+.WingTabRight:hover
+{
+	image-color: $DARK$;
+}
+
+.WingCircleButton
+{
+	image-color: $DARK$;
+}
+.WingCircleButton:hover
+{
+	image-color: $BG$;
+}
+
+.AvatarWingCell
+{
+	image-color: $BG$;
+}
+
+.Separator
+{
+	image-color: $DARK$;
+}
+
+.SliderBackground
+{
+	image-color: $DARK$;
+}
+
+.BackgroundModal
+{
+	image-color: $DARK$;
+}
+
+.BackgroundHeader
+{
+	image-color: $BASE$;
+}
+
+.Background_Header
+{
+	image-color: $BASE$;
+}
+
+.BackgroundFooter
+{
+	image-color: $BG$;
+}
+
+.BackgroundPanel
+{
+	image-color: $BG$;
+}
+
+.BackgroundUserCompact	
+{
+	image-color: $BASE$;
+}
+
+//// Icons and other accents
+
+.Icon
+{
+	image-color: $ACCT$;
+}
+
+.Icon_Alt
+{
+	image-color: $ACCDK$;
+}
+
+.BadgeJump
+{
+	image-color: $ACCT$;
+}
+
+.ElementClass_Scrollbar_HandleImage
+{
+	image-color: $ACCT$;
+}
+
+.ElementClass_Slider_HandleImage
+{
+	image-color: $ACCTDK$;
+}
+
+.Slider:hover>.ElementClass_Slider_HandleImage
+{
+	image-color: $ACCT$;
+}
+.Slider:active>.ElementClass_Slider_HandleImage
+{
+	image-color: $ACCT$;
+}
+
+.SliderFill
+{
+	image-color: $ACCDK$;
+}
+.Slider:hover>.SliderFill
+{
+	image-color: $ACCT$;
+}
+.Slider:active>.SliderFill
+{
+	image-color: $ACCT$;
+}
+
+
+//// Text
+
+.H1
+{
+	text-color: $TEXTHI$;
+}
+.H2
+{
+	text-color: $TEXT$;
+}
+.H3
+{
+	text-color: $TEXTHI$;
+}
+.H4
+{
+	text-color: $TEXT$;
+}

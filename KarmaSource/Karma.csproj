@@ -1,0 +1,245 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Karma</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net6.0</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="Karma.Api.QMColor.Styles.info.karma" />
+    <None Remove="Karma.Api.QMColor.Styles.overrides.karma" />
+    <None Remove="Karma.Resources.AbyssEmblem.png" />
+    <None Remove="Karma.Resources.AvatarIcon.png" />
+    <None Remove="Karma.Resources.BotsIcon.png" />
+    <None Remove="Karma.Resources.BreakNHaulIcon.png" />
+    <None Remove="Karma.Resources.CratesIcon.png" />
+    <None Remove="Karma.Resources.DeflectIcon.png" />
+    <None Remove="Karma.Resources.EggIcon.png" />
+    <None Remove="Karma.Resources.FishIcon.png" />
+    <None Remove="Karma.Resources.GardenIcon.png" />
+    <None Remove="Karma.Resources.GrabberIcon.png" />
+    <None Remove="Karma.Resources.Header.png" />
+    <None Remove="Karma.Resources.HeadsetIcon.png" />
+    <None Remove="Karma.Resources.HistoryIcon.png" />
+    <None Remove="Karma.Resources.HorizontalPanel.png" />
+    <None Remove="Karma.Resources.KarmaIcon.png" />
+    <None Remove="Karma.Resources.KarmaIconMuted.png" />
+    <None Remove="Karma.Resources.KarmaLogo.png" />
+    <None Remove="Karma.Resources.KarmaSplash.png" />
+    <None Remove="Karma.Resources.LewdIcon.png" />
+    <None Remove="Karma.Resources.LogsIcon.png" />
+    <None Remove="Karma.Resources.MediaIcon.png" />
+    <None Remove="Karma.Resources.MediaNext.png" />
+    <None Remove="Karma.Resources.MediaPlay.png" />
+    <None Remove="Karma.Resources.MediaPrevious.png" />
+    <None Remove="Karma.Resources.MediaTrack.png" />
+    <None Remove="Karma.Resources.MovementsIcon.png" />
+    <None Remove="Karma.Resources.Murder4Icon.png" />
+    <None Remove="Karma.Resources.MusicIcon.png" />
+    <None Remove="Karma.Resources.NameplateAccent.png" />
+    <None Remove="Karma.Resources.NameplateBase.png" />
+    <None Remove="Karma.Resources.NameplateOutline.png" />
+    <None Remove="Karma.Resources.NeedleIcon.png" />
+    <None Remove="Karma.Resources.Panel.png" />
+    <None Remove="Karma.Resources.PinIcon.png" />
+    <None Remove="Karma.Resources.PixelGunIcon.png" />
+    <None Remove="Karma.Resources.PlayerIcon.png" />
+    <None Remove="Karma.Resources.PlayerList.png" />
+    <None Remove="Karma.Resources.ProtectionsIcon.png" />
+    <None Remove="Karma.Resources.ReportIcon.png" />
+    <None Remove="Karma.Resources.RoomIcon.png" />
+    <None Remove="Karma.Resources.SettingsIcon.png" />
+    <None Remove="Karma.Resources.ThankYouPet.png" />
+    <None Remove="Karma.Resources.TVIcon.png" />
+    <None Remove="Karma.Resources.UIIcon.png" />
+    <None Remove="Karma.Resources.VoxelCraftIcon.png" />
+    <None Remove="Karma.Resources.VRConsole.png" />
+    <None Remove="Karma.Resources.WIPIcon.png" />
+    <None Remove="Karma.Resources.WorldHostIcon.png" />
+    <None Remove="Karma.Resources.LoadingMusic.wav" />
+    <None Remove="Karma.Resources.badapple.bin" />
+    <None Remove="Karma.LunarGuard.dll" />
+    <None Remove="Karma.LunarGuard.linux.dll" />
+    <EmbeddedResource Include="Karma.Api.QMColor.Styles.info.karma" LogicalName="Karma.Api.QMColor.Styles.info.karma" />
+    <EmbeddedResource Include="Karma.Api.QMColor.Styles.overrides.karma" LogicalName="Karma.Api.QMColor.Styles.overrides.karma" />
+    <EmbeddedResource Include="Karma.Resources.AbyssEmblem.png" LogicalName="Karma.Resources.AbyssEmblem.png" />
+    <EmbeddedResource Include="Karma.Resources.AvatarIcon.png" LogicalName="Karma.Resources.AvatarIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.BotsIcon.png" LogicalName="Karma.Resources.BotsIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.BreakNHaulIcon.png" LogicalName="Karma.Resources.BreakNHaulIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.CratesIcon.png" LogicalName="Karma.Resources.CratesIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.DeflectIcon.png" LogicalName="Karma.Resources.DeflectIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.EggIcon.png" LogicalName="Karma.Resources.EggIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.FishIcon.png" LogicalName="Karma.Resources.FishIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.GardenIcon.png" LogicalName="Karma.Resources.GardenIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.GrabberIcon.png" LogicalName="Karma.Resources.GrabberIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.Header.png" LogicalName="Karma.Resources.Header.png" />
+    <EmbeddedResource Include="Karma.Resources.HeadsetIcon.png" LogicalName="Karma.Resources.HeadsetIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.HistoryIcon.png" LogicalName="Karma.Resources.HistoryIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.HorizontalPanel.png" LogicalName="Karma.Resources.HorizontalPanel.png" />
+    <EmbeddedResource Include="Karma.Resources.KarmaIcon.png" LogicalName="Karma.Resources.KarmaIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.KarmaIconMuted.png" LogicalName="Karma.Resources.KarmaIconMuted.png" />
+    <EmbeddedResource Include="Karma.Resources.KarmaLogo.png" LogicalName="Karma.Resources.KarmaLogo.png" />
+    <EmbeddedResource Include="Karma.Resources.KarmaSplash.png" LogicalName="Karma.Resources.KarmaSplash.png" />
+    <EmbeddedResource Include="Karma.Resources.LewdIcon.png" LogicalName="Karma.Resources.LewdIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.LogsIcon.png" LogicalName="Karma.Resources.LogsIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.MediaIcon.png" LogicalName="Karma.Resources.MediaIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.MediaNext.png" LogicalName="Karma.Resources.MediaNext.png" />
+    <EmbeddedResource Include="Karma.Resources.MediaPlay.png" LogicalName="Karma.Resources.MediaPlay.png" />
+    <EmbeddedResource Include="Karma.Resources.MediaPrevious.png" LogicalName="Karma.Resources.MediaPrevious.png" />
+    <EmbeddedResource Include="Karma.Resources.MediaTrack.png" LogicalName="Karma.Resources.MediaTrack.png" />
+    <EmbeddedResource Include="Karma.Resources.MovementsIcon.png" LogicalName="Karma.Resources.MovementsIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.Murder4Icon.png" LogicalName="Karma.Resources.Murder4Icon.png" />
+    <EmbeddedResource Include="Karma.Resources.MusicIcon.png" LogicalName="Karma.Resources.MusicIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.NameplateAccent.png" LogicalName="Karma.Resources.NameplateAccent.png" />
+    <EmbeddedResource Include="Karma.Resources.NameplateBase.png" LogicalName="Karma.Resources.NameplateBase.png" />
+    <EmbeddedResource Include="Karma.Resources.NameplateOutline.png" LogicalName="Karma.Resources.NameplateOutline.png" />
+    <EmbeddedResource Include="Karma.Resources.NeedleIcon.png" LogicalName="Karma.Resources.NeedleIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.Panel.png" LogicalName="Karma.Resources.Panel.png" />
+    <EmbeddedResource Include="Karma.Resources.PinIcon.png" LogicalName="Karma.Resources.PinIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.PixelGunIcon.png" LogicalName="Karma.Resources.PixelGunIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.PlayerIcon.png" LogicalName="Karma.Resources.PlayerIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.PlayerList.png" LogicalName="Karma.Resources.PlayerList.png" />
+    <EmbeddedResource Include="Karma.Resources.ProtectionsIcon.png" LogicalName="Karma.Resources.ProtectionsIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.ReportIcon.png" LogicalName="Karma.Resources.ReportIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.RoomIcon.png" LogicalName="Karma.Resources.RoomIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.SettingsIcon.png" LogicalName="Karma.Resources.SettingsIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.ThankYouPet.png" LogicalName="Karma.Resources.ThankYouPet.png" />
+    <EmbeddedResource Include="Karma.Resources.TVIcon.png" LogicalName="Karma.Resources.TVIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.UIIcon.png" LogicalName="Karma.Resources.UIIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.VoxelCraftIcon.png" LogicalName="Karma.Resources.VoxelCraftIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.VRConsole.png" LogicalName="Karma.Resources.VRConsole.png" />
+    <EmbeddedResource Include="Karma.Resources.WIPIcon.png" LogicalName="Karma.Resources.WIPIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.WorldHostIcon.png" LogicalName="Karma.Resources.WorldHostIcon.png" />
+    <EmbeddedResource Include="Karma.Resources.LoadingMusic.wav" LogicalName="Karma.Resources.LoadingMusic.wav" />
+    <EmbeddedResource Include="Karma.Resources.badapple.bin" LogicalName="Karma.Resources.badapple.bin" />
+    <EmbeddedResource Include="Karma.LunarGuard.dll" LogicalName="Karma.LunarGuard.dll" />
+    <EmbeddedResource Include="Karma.LunarGuard.linux.dll" LogicalName="Karma.LunarGuard.linux.dll" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="MelonLoader" />
+    <Reference Include="System.Runtime.InteropServices">
+      <HintPath>../../../../../../usr/share/dotnet/shared/Microsoft.NETCore.App/6.0.36/System.Runtime.InteropServices.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2CppVRC.Styles" />
+    <Reference Include="Il2CppVRCCore-Standalone" />
+    <Reference Include="System.Collections">
+      <HintPath>../../../../../../usr/share/dotnet/shared/Microsoft.NETCore.App/6.0.36/System.Collections.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2Cppmscorlib" />
+    <Reference Include="UnityEngine.CoreModule" />
+    <Reference Include="Assembly-CSharp" />
+    <Reference Include="UnityEngine.AudioModule" />
+    <Reference Include="UnityEngine.AnimationModule" />
+    <Reference Include="UnityEngine.PhysicsModule" />
+    <Reference Include="UnityEngine.ParticleSystemModule" />
+    <Reference Include="UnityEngine.ClothModule" />
+    <Reference Include="0Harmony" />
+    <Reference Include="Il2CppPhotonClient" />
+    <Reference Include="System.Text.RegularExpressions">
+      <HintPath>../../../../../../usr/share/dotnet/shared/Microsoft.NETCore.App/6.0.36/System.Text.RegularExpressions.dll</HintPath>
+    </Reference>
+    <Reference Include="Assembly-CSharp-firstpass" />
+    <Reference Include="Il2CppInterop.Runtime" />
+    <Reference Include="Il2CppVRCSDKBase" />
+    <Reference Include="UnityEngine.UI" />
+    <Reference Include="Unity.TextMeshPro" />
+    <Reference Include="Il2CppVRCSDK3A" />
+    <Reference Include="System.IO.Compression">
+      <HintPath>../../../../../../usr/share/dotnet/shared/Microsoft.NETCore.App/6.0.36/System.IO.Compression.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2CppVRCSDK3" />
+    <Reference Include="Il2CppVRCSDK2" />
+    <Reference Include="Il2CppVRC.Udon" />
+    <Reference Include="UnityEngine.UIModule" />
+    <Reference Include="System.Net.Http">
+      <HintPath>../../../../../../usr/share/dotnet/shared/Microsoft.NETCore.App/6.0.36/System.Net.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>../../../vrcclient/ILSpy_linux-x64_11.1.0.9782/Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.ThreadPool">
+      <HintPath>../../../../../../usr/share/dotnet/shared/Microsoft.NETCore.App/6.0.36/System.Threading.ThreadPool.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Collections.Concurrent">
+      <HintPath>../../../../../../usr/share/dotnet/shared/Microsoft.NETCore.App/6.0.36/System.Collections.Concurrent.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json">
+      <HintPath>../../../../../../usr/share/dotnet/shared/Microsoft.NETCore.App/6.0.36/System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule" />
+    <Reference Include="Il2CppLocalization.LocalizableString" />
+    <Reference Include="Il2CppVRC.UI.Shared" />
+    <Reference Include="Microsoft.Windows.SDK.NET" />
+    <Reference Include="websocket-sharp" />
+    <Reference Include="System.Diagnostics.Process">
+      <HintPath>../../../../../../usr/share/dotnet/shared/Microsoft.NETCore.App/6.0.36/System.Diagnostics.Process.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.WebSockets.Client">
+      <HintPath>../../../../../../usr/share/dotnet/shared/Microsoft.NETCore.App/6.0.36/System.Net.WebSockets.Client.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.WebSockets">
+      <HintPath>../../../../../../usr/share/dotnet/shared/Microsoft.NETCore.App/6.0.36/System.Net.WebSockets.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2CppVRC.UI.Elements" />
+    <Reference Include="System.Net.HttpListener">
+      <HintPath>../../../../../../usr/share/dotnet/shared/Microsoft.NETCore.App/6.0.36/System.Net.HttpListener.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Thread">
+      <HintPath>../../../../../../usr/share/dotnet/shared/Microsoft.NETCore.App/6.0.36/System.Threading.Thread.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2CppVRC.Udon.Common" />
+    <Reference Include="Il2CppSystem.Collections.Immutable" />
+    <Reference Include="System.Threading">
+      <HintPath>../../../../../../usr/share/dotnet/shared/Microsoft.NETCore.App/6.0.36/System.Threading.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization.Formatters">
+      <HintPath>../../../../../../usr/share/dotnet/shared/Microsoft.NETCore.App/6.0.36/System.Runtime.Serialization.Formatters.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Primitives">
+      <HintPath>../../../../../../usr/share/dotnet/shared/Microsoft.NETCore.App/6.0.36/System.Net.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2CppInterop.Common" />
+    <Reference Include="System.IO.MemoryMappedFiles">
+      <HintPath>../../../../../../usr/share/dotnet/shared/Microsoft.NETCore.App/6.0.36/System.IO.MemoryMappedFiles.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Algorithms">
+      <HintPath>../../../../../../usr/share/dotnet/shared/Microsoft.NETCore.App/6.0.36/System.Security.Cryptography.Algorithms.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Console">
+      <HintPath>../../../../../../usr/share/dotnet/shared/Microsoft.NETCore.App/6.0.36/System.Console.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2CppVRC.Core.Data" />
+    <Reference Include="UnityEngine.TextRenderingModule" />
+    <Reference Include="Il2CppDataModel" />
+    <Reference Include="System.Linq">
+      <HintPath>../../../../../../usr/share/dotnet/shared/Microsoft.NETCore.App/6.0.36/System.Linq.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Memory">
+      <HintPath>../../../../../../usr/share/dotnet/shared/Microsoft.NETCore.App/6.0.36/System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.InputLegacyModule" />
+    <Reference Include="UnityEngine.ImageConversionModule" />
+    <Reference Include="UnityEngine.IMGUIModule" />
+    <Reference Include="UnityEngine.VRModule" />
+    <Reference Include="System.Collections.Specialized">
+      <HintPath>../../../../../../usr/share/dotnet/shared/Microsoft.NETCore.App/6.0.36/System.Collections.Specialized.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2CppUniTask" />
+    <Reference Include="UnityEngine.XRModule" />
+    <Reference Include="System.Security.Cryptography.Primitives">
+      <HintPath>../../../../../../usr/share/dotnet/shared/Microsoft.NETCore.App/6.0.36/System.Security.Cryptography.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2CppVRC.UI.Core" />
+    <Reference Include="Il2CppVRC.UI.Voyager.Content.Fragments" />
+    <Reference Include="UnityEngine.UnityWebRequestTextureModule" />
+    <Reference Include="UnityEngine.UnityWebRequestWWWModule" />
+  </ItemGroup>
+</Project>

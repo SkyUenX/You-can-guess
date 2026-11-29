@@ -1,0 +1,26 @@
+{
+	"Name": "Basic recolorable skin",
+	"SpritesToGrayscale": [
+		"images/background_layer_01", 
+		"images/background_layer_02_lines", 
+		"images/backgroundbottom", 
+		"images/backgroundoutline", 
+		"images/backgroundtop", 
+		"images/button_default", 
+		"images/button_hover", 
+		"images/dotted_panel", 
+		"images/notif_tab_marker", 
+		"images/notif_tab_marker_active", 
+		"images/notif_tab_marker_hover", 
+		"images/page_backdrop", 
+		"images/page_tab_backdrop", 
+		"images/page_tab_backdrop_hover", 
+		"images/panel_2_modal", 
+		"images/sliderfill", 
+		"images/tabbottom",
+		"images/tableft",
+		"images/tabright",
+		"images/wing_item_backdrop",
+		"images/wing_item_backdrop_hover"
+	]
+}
